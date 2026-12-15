@@ -142,7 +142,7 @@ Arguments:
 
 ⸻
 
-#### **X Semantic Search** 
+#### **X Semantic Search**
 
 Description:
 Fetch X posts relevant to a semantic query.
