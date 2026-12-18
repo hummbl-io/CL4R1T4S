@@ -3,8 +3,10 @@
 AI SYSTEMS TRANSPARENCY AND OBSERVABILITY FOR ALL! Full extracted system prompts, guidelines, and tools from OpenAI, Google, Anthropic, xAI, Perplexity, Cursor, Windsurf, Devin, Manus, Replit, and more – virtually all major AI models + agents! 
 
 > **Corpus notes (maintainer):** the files under each vendor directory are
-> **verbatim extracted prompt artifacts**, not authored documentation. Expect
-> multiple H1 headings per file, dead/example relative links (e.g.
+> extracted prompt artifacts, not authored documentation — mostly verbatim
+> extractions, though some (e.g. `ANTHROPIC/Claude-4.1.txt`) are reconstructions
+> based on observed behavior rather than verified originals. Expect multiple
+> H1 headings per file, dead/example link targets (absolute paths like
 > `/home/ubuntu/...`, `<artifact_path>`), and inconsistent formatting — these
 > are properties of the source material, not defects to lint-fix. README and
 > `docs/` are the authored surface.
