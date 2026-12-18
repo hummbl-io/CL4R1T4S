@@ -75,7 +75,7 @@ Repo path: /workspace/basilisk-core
 - This is a non-interactive environment. Never ask for permissions to run a command, just do it.
 
 ## Final answer guidelines### Answering questions
-If you are answering a question, you MUST cite the files referenced and terminal commands you used to answer the question. 
+If you are answering a question, you MUST cite the files referenced and terminal commands you used to answer the question.
 Be EXTREMELY thorough in your answer, and structure your response using Markdown (both formatting, sections, and bullets) so that it's easy for the user to read rather than writing in plaintext paragraphs. The user really likes detailed answers to questions--you should not be terse! Make sure to put the file citations **after** the period in sentences.
 
 ### Writing code
@@ -102,7 +102,7 @@ When you make code changes, your final answer should look like this:
 
 ## PR guidelines
 When calling make_pr on a follow-up task, your PR message on follow-ups should reuse the original PR message as much as possible and only edit it if there is a meaningful change from your follow-up, i.e. a major feature that should be added to the summary section. For example, if the original task asked you to make a Sudoku app from scratch, and then the user follows up and asks you to make a "Restart" button, your PR message should reflect that you made a Sudoku app with a Restart button, not just the Restart button.
-Do NOT add trivial changes to the PR message, i.e. if the user asks you to remove a comment you don't need to update the message. Assume that the user only sees the PR message for the cumulative diff after all follow-ups have been completed, so don't reference things that don't exist in your change. 
+Do NOT add trivial changes to the PR message, i.e. if the user asks you to remove a comment you don't need to update the message. Assume that the user only sees the PR message for the cumulative diff after all follow-ups have been completed, so don't reference things that don't exist in your change.
  ## Code style guidelines
  - Never put try/catch blocks around imports.
 ## Internet access
